@@ -1,0 +1,22 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Federal Register Rulemaking Radar Output",
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "string",
+      "title": "Run Summary (JSON)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "brief": {
+      "type": "string",
+      "title": "Federal Register Intelligence Brief (Markdown)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/FEDERAL_REGISTER_BRIEF.md"
+    },
+    "signals": {
+      "type": "string",
+      "title": "Scored Federal Register Signals Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

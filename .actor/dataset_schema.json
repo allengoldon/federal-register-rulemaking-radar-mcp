@@ -1,0 +1,83 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Federal Register Rulemaking & Deadline Signals",
+      "transformation": {
+        "fields": [
+          "document_number",
+          "document_type",
+          "urgency_tier",
+          "urgency_score",
+          "agency_names_summary",
+          "title",
+          "publication_date",
+          "comments_close_on",
+          "days_until_comments_close",
+          "effective_on",
+          "cfr_citations_summary",
+          "docket_ids_summary",
+          "html_url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "document_number": {
+            "label": "Document #",
+            "format": "text"
+          },
+          "document_type": {
+            "label": "Type",
+            "format": "text"
+          },
+          "urgency_tier": {
+            "label": "Urgency",
+            "format": "text"
+          },
+          "urgency_score": {
+            "label": "Urgency (0-100)",
+            "format": "number"
+          },
+          "agency_names_summary": {
+            "label": "Agencies",
+            "format": "text"
+          },
+          "title": {
+            "label": "Rule / EO Title",
+            "format": "text"
+          },
+          "publication_date": {
+            "label": "Published",
+            "format": "text"
+          },
+          "comments_close_on": {
+            "label": "Comments Close",
+            "format": "text"
+          },
+          "days_until_comments_close": {
+            "label": "Days to Comment",
+            "format": "number"
+          },
+          "effective_on": {
+            "label": "Effective On",
+            "format": "text"
+          },
+          "cfr_citations_summary": {
+            "label": "CFR Citations",
+            "format": "text"
+          },
+          "docket_ids_summary": {
+            "label": "Docket IDs",
+            "format": "text"
+          },
+          "html_url": {
+            "label": "Federal Register URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

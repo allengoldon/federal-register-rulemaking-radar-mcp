@@ -1,0 +1,149 @@
+{
+  "title": "Federal Register Rulemaking, EO & Deadline Radar Input",
+  "description": "Query official unauthenticated US Federal Register JSON APIs (documents.json, documents/{document_number}.json, agencies.json) for Final Rules, Proposed Rules, Notices, and Presidential Executive Orders across federal agencies with 0-100 Regulatory Urgency & Comment Deadline scoring.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "agencies": {
+      "title": "Federal Agencies (Acronyms or Slugs)",
+      "type": "array",
+      "description": "Optional list of federal agency acronyms or official Federal Register slugs (for example: SEC, FDA, FTC, EPA, OFAC, TREAS, FCC, CMS, EOP, or securities-and-exchange-commission). Leave empty to monitor all federal agencies.",
+      "editor": "stringList",
+      "default": [],
+      "prefill": [
+        "SEC",
+        "FDA",
+        "FTC",
+        "EPA",
+        "OFAC",
+        "FCC",
+        "CMS"
+      ]
+    },
+    "documentTypes": {
+      "title": "Federal Register Document Types",
+      "type": "array",
+      "description": "Document types to monitor: RULE (Final Rules), PRORULE (Proposed Rules), NOTICE (Notices), PRESDOCU (Presidential Documents / Executive Orders).",
+      "editor": "stringList",
+      "default": [
+        "RULE",
+        "PRORULE",
+        "PRESDOCU"
+      ],
+      "prefill": [
+        "RULE",
+        "PRORULE",
+        "NOTICE",
+        "PRESDOCU"
+      ]
+    },
+    "query": {
+      "title": "Full-Text Search Query",
+      "type": "string",
+      "description": "Optional search phrase executed against conditions[term] in www.federalregister.gov/api/v1/documents.json (for example: artificial intelligence, cybersecurity, tariffs, sanctions).",
+      "editor": "textfield",
+      "default": "",
+      "prefill": ""
+    },
+    "keywords": {
+      "title": "Additional Relevance Keywords",
+      "type": "array",
+      "description": "Optional extra keywords for relevance scoring and brief highlighting.",
+      "editor": "stringList",
+      "default": [],
+      "prefill": []
+    },
+    "documentNumbers": {
+      "title": "Specific Document Numbers (Direct Lookup)",
+      "type": "array",
+      "description": "Optional explicit Federal Register document numbers to fetch directly via /api/v1/documents/{document_number}.json (for example: 2026-23951, 2026-25042).",
+      "editor": "stringList",
+      "default": [],
+      "prefill": []
+    },
+    "cfrTitle": {
+      "title": "CFR Title Filter (1-50)",
+      "type": "integer",
+      "description": "Optional Code of Federal Regulations title number (for example: 17 for Commodity & Securities Exchanges, 21 for Food & Drugs, 40 for Protection of Environment, 47 for Telecommunication).",
+      "editor": "number",
+      "minimum": 0,
+      "maximum": 50,
+      "default": 0
+    },
+    "significantOnly": {
+      "title": "EO 12866 Significant Actions Only",
+      "type": "boolean",
+      "description": "Restrict results to regulatory actions flagged as economically or policy significant (conditions[significant]=1).",
+      "editor": "checkbox",
+      "default": false
+    },
+    "openCommentsOnly": {
+      "title": "Open Comment Deadlines Only",
+      "type": "boolean",
+      "description": "Filter for rules/notices with comments_close_on on or after today (UTC).",
+      "editor": "checkbox",
+      "default": false
+    },
+    "lookbackDays": {
+      "title": "Publication Lookback Window (Days)",
+      "type": "integer",
+      "description": "Filter documents published within the last N days. Set to 0 to disable the publication date lower bound.",
+      "editor": "number",
+      "default": 30,
+      "prefill": 30,
+      "minimum": 0,
+      "maximum": 3650
+    },
+    "enrichDetails": {
+      "title": "Enrich Top Signals via Document Detail API",
+      "type": "boolean",
+      "description": "When enabled, fetches /api/v1/documents/{document_number}.json for top-scoring signals to attach full docket metadata, RIN details, Regulations.gov URLs, and XML/body links.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "maxDetailLookups": {
+      "title": "Max Detail API Lookups",
+      "type": "integer",
+      "description": "Maximum number of /documents/{document_number}.json detail calls per run (0-25).",
+      "editor": "number",
+      "default": 5,
+      "minimum": 0,
+      "maximum": 25
+    },
+    "maxPages": {
+      "title": "Max Search Result Pages",
+      "type": "integer",
+      "description": "Maximum paginated requests to /api/v1/documents.json (1-5).",
+      "editor": "number",
+      "default": 2,
+      "minimum": 1,
+      "maximum": 5
+    },
+    "maxOutputItems": {
+      "title": "Max Output Rulemaking Signals",
+      "type": "integer",
+      "description": "Maximum number of prioritized, Zero-PII rulemaking signals emitted (1-200).",
+      "editor": "number",
+      "default": 30,
+      "prefill": 30,
+      "minimum": 1,
+      "maximum": 200
+    },
+    "userAgent": {
+      "title": "Custom Descriptive User-Agent",
+      "type": "string",
+      "description": "Optional descriptive User-Agent header for Federal Register API requests.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "maxBudgetCents": {
+      "title": "Optional Budget Cap (USD Cents)",
+      "type": "integer",
+      "description": "Optional soft budget cap in US cents (for example: 25 means $0.25). Leave at 0 to inherit Apify platform spending limits.",
+      "editor": "number",
+      "default": 0,
+      "minimum": 0
+    }
+  },
+  "required": []
+}
