@@ -13,5 +13,15 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "seoTitle": "US Federal Register Rules & Executive Order MCP",
+  "seoDescription": "Zero-config US Federal Register MCP for SEC, FDA, FTC, EPA, and OFAC rules, Executive Orders, CFR citations, and open comment deadlines. No API keys.",
+  "categories": [
+    "MCP_SERVER",
+    "BUSINESS",
+    "NEWS",
+    "AI"
+  ],
+  "readme": "../README.md",
+  "webServerMcpPath": "/mcp"
 }
