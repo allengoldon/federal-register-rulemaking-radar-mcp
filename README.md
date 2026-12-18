@@ -2,6 +2,12 @@
 
 Monitor live US **Federal Register** Final Rules, Proposed Rules, Notices, and **Presidential Executive Orders** directly via official unauthenticated US Government JSON APIs (`www.federalregister.gov/api/v1/documents.json`, `/documents/{document_number}.json`, and `/agencies.json`) from a single Apify Actor, `uvx`-installable CLI, or Hosted/Stdio **Model Context Protocol (MCP)** server.
 
+> **Run 24×7 Hosted or Upgrade Your Workflow:**
+> - **Run Hosted on Apify Store / Cloud MCP:** [Apify Store (`devpulse_labs/federal-register-rulemaking-radar-mcp`)](https://apify.com/devpulse_labs/federal-register-rulemaking-radar-mcp) · [One-Click Hosted MCP (`mcp.apify.com`)](https://mcp.apify.com/?actors=devpulse_labs/federal-register-rulemaking-radar-mcp) · [GitHub Source](https://github.com/allengoldon/federal-register-rulemaking-radar-mcp)
+> - **Need Executive White-Label SEC EDGAR, Federal Register & OFAC Compliance Briefs?** → [**US Regulatory Intelligence Pack ($49 Solo / $99 Team)**](https://havsoul.gumroad.com/l/us-regulatory-sec-federal-register-pack) · [**Live White-Label RegTech Brief Preview (`Cmd/Ctrl+P` → PDF)**](https://allengoldon.github.io/previews/us-regulatory-sec-federal-register-dossier.html)
+> - **Get All 10+ Engineering, GEO, DevSecOps & MCP Kits (Save 60%+):** → [**DevPulse All-Access Bundle ($99 Solo / $149 Team)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle)
+> - **Enforce Automated GitHub CI/CD PR Blocking Gates:** → [**DevPulse AI-Ready PR Gate (GitHub Marketplace)**](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate)
+
 Built for regulatory compliance teams, corporate legal & government affairs groups, fintech/healthcare/energy policy analysts, and AI research agents requiring structured agency filtering (`SEC`, `FDA`, `FTC`, `EPA`, `OFAC`, `Treasury`, `FCC`, `CMS`, `EOP`), CFR title citations, docket IDs, RIN tracking, `0–100` Regulatory Urgency & Comment Deadline scoring, and Zero-PII `FEDERAL_REGISTER_BRIEF.md` executive briefs without HTML scraping or paid API keys.
 
 ---
