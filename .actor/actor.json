@@ -1,7 +1,7 @@
 {
   "actorSpecification": 1,
   "name": "federal-register-rulemaking-radar-mcp",
-  "title": "Federal Register Rulemaking, EO & Deadline Radar MCP",
+  "title": "US Federal Register Rulemaking & Executive Order Radar MCP",
   "description": "Monitor official US Federal Register Final Rules, Proposed Rules, Notices, and Presidential Executive Orders via unauthenticated federalregister.gov JSON APIs (/api/v1/documents.json, /documents/{document_number}.json, /agencies.json) across SEC, FDA, FTC, EPA, Treasury/OFAC, FCC, CMS, and Executive Office of the President with 0-100 Regulatory Urgency & Comment Deadline scoring, CFR citations, docket IDs, FEDERAL_REGISTER_BRIEF.md generation, Zero-PII scrubbing, and Hosted/Stdio MCP support.",
   "version": "0.1",
   "buildTag": "latest",
